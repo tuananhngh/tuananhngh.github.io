@@ -1,3 +1,7 @@
+- date: "December 2026"
+  text: "Our paper \"Bandits in Prod: Hyperparameter Optimization at Inference Time\" has been accepted to the Main Technical Track at AAAI-2027."
+  # Fill in the paper link below. The link icon stays hidden while it is empty.
+  url: ""
 - date: "November 2026"
   text: "New side project: PickleStats, a free statistics page that analyzes your pickleball game from your DUPR matches. Rating trends, form vs. expected results, partners, opponents and concrete tips to improve. Everything runs in your browser."
   url: "https://tuananhngh.github.io/picklestats/"
