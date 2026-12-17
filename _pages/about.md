@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+tab_title: tuananhngh's homepage
 
 profile:
   align: right
