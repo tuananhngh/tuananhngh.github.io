@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: Applied Scientist at <a href='https://www.tiime.fr/'>Tiime Software</a>
 
 profile:
   align: right
